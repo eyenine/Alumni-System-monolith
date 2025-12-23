@@ -1,0 +1,45 @@
+# Maven
+target/
+*.iml
+.mvn/
+mvnw*
+
+# IDE
+.idea/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Env
+.env
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-error.log
+pnpm-debug.log
+bun.lockb
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Frontend build outputs
+dist/
+build/
+.next/
+out/
+.vite/
+
+# Frontend cache
+.cache/
+.parcel-cache/
+.turbo/
+
